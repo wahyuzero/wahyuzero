@@ -33,9 +33,7 @@ I'm **Wahyu Febri**, a developer from **Purbalingga, Indonesia** 🇮🇩. I enj
 | Project | What it is |
 | --- | --- |
 | [**Scorp**](https://github.com/wahyuzero/scorp) | A tiny Go agent that connects an LLM to your system. |
-| [**UMKMCraft**](https://github.com/wahyuzero/umkmcraft) | A fast, modular website engine for Indonesian MSMEs. |
-| [**ReplyForge**](https://github.com/wahyuzero/replyforge) | Smart, free, open-source auto-reply for WhatsApp. |
-| [**9router**](https://github.com/wahyuzero/9router) | A multi-provider AI coding setup with automatic fallback. |
+| [**CloakBrowser Termux**](https://github.com/wahyuzero/cloak-browser-termux) | Run stealth-Chromium MCP natively on Android via Termux — no root, no proot. |
 | [**WinXP Web**](https://github.com/wahyuzero/winxp-web) | A browser-based Windows XP-inspired desktop experience. |
 
 ## GitHub overview
