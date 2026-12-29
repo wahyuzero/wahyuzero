@@ -62,6 +62,9 @@ I'm **Wahyu Febri**, a developer from **Purbalingga, Indonesia** 🇮🇩. I enj
 | Repository | Contribution | Details |
 | --- | --- | --- |
 | [**`torvalds/linux`**](https://github.com/torvalds/linux) | [`io_uring: pack struct io_kiocb to 248 bytes`](https://github.com/torvalds/linux/commit/8cd0a2c8e0dc92a2342eeaabf00d5281293ebc27) | Mainline Linux kernel (`io_uring`) · commit [`8cd0a2c`](https://github.com/torvalds/linux/commit/8cd0a2c8e0dc92a2342eeaabf00d5281293ebc27) · signed-off by Jens Axboe |
+| [**`test-zeus-ai/testzeus-hercules`**](https://github.com/test-zeus-ai/testzeus-hercules) | Core agent hardening, MCP server/dashboard, API verification & Appium automation | 4 merged PRs ([`#157`](https://github.com/test-zeus-ai/testzeus-hercules/pull/157)–[`#160`](https://github.com/test-zeus-ai/testzeus-hercules/pull/160)) |
+| [**`cheaper-inference/OmniRoute`**](https://github.com/cheaper-inference/OmniRoute) | [`fix(dashboard): guard null modelAliases values in model picker`](https://github.com/cheaper-inference/OmniRoute/pull/5792) | Co-authored fix ([`#5792`](https://github.com/cheaper-inference/OmniRoute/pull/5792)) |
+| [**`Propaganistas/Laravel-Disposable-Email`**](https://github.com/Propaganistas/Laravel-Disposable-Email) | [`Fix TypeError on non-string input and deprecation notice`](https://github.com/Propaganistas/Laravel-Disposable-Email/pull/67) | Merged PR ([`#67`](https://github.com/Propaganistas/Laravel-Disposable-Email/pull/67)) |
 
 ## Let's connect
 
