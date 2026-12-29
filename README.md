@@ -57,6 +57,12 @@ I'm **Wahyu Febri**, a developer from **Purbalingga, Indonesia** 🇮🇩. I enj
   <sub>A fresh thought for the next build. The quote changes automatically.</sub>
 </p>
 
+## Upstream contributions
+
+| Repository | Contribution | Details |
+| --- | --- | --- |
+| [**`torvalds/linux`**](https://github.com/torvalds/linux) | [`io_uring: pack struct io_kiocb to 248 bytes`](https://github.com/torvalds/linux/commit/8cd0a2c8e0dc92a2342eeaabf00d5281293ebc27) | Mainline Linux kernel (`io_uring`) · commit [`8cd0a2c`](https://github.com/torvalds/linux/commit/8cd0a2c8e0dc92a2342eeaabf00d5281293ebc27) · signed-off by Jens Axboe |
+
 ## Let's connect
 
 <p align="center">
