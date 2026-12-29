@@ -10,22 +10,24 @@
 
 ## About
 
-I'm **Wahyu Febri**, a developer from **Purbalingga, Indonesia** 🇮🇩. I enjoy building practical web applications, experimenting with developer tools, and exploring how AI can make everyday workflows simpler.
+I'm **Wahyu Febri**, a developer from **Purbalingga, Indonesia** 🇮🇩. Day-to-day I build practical web apps and backend services, while on the side I love experimenting with Linux/Termux developer tools and AI-assisted engineering workflows.
 
-- 🔭 Building: web apps, automation, and open-source tools
-- 🌱 Learning: backend systems, databases, and security
+- 🔭 Building: web applications, automation, and open-source Linux/Termux tooling
+- 🌱 Exploring: systems internals, databases, security, and AI-assisted systems engineering
 - ☕ Working style: curious, iterative, and occasionally powered by too much coffee
 - 💬 Motto: *build useful things, keep learning, share what works*
 
 ## What I work with
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css,python,nodejs,express,react,vue,postgres,redis,docker,git,github,linux,vscode&perline=8" alt="Technology stack" />
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,nodejs,python,go,react,vue,postgres,redis,docker,git,github,linux,vscode&perline=8" alt="Technology stack" />
 </p>
 
 <p align="center">
   <a href="https://github.com/anthropics/claude-code"><img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" /></a>
   <a href="https://github.com/earendil-works/pi"><img src="https://img.shields.io/badge/Pi_Agent-6E56CF?style=for-the-badge&logo=pi&logoColor=white" alt="Pi Agent" /></a>
+  <a href="https://opencode.ai"><img src="https://img.shields.io/badge/OpenCode-18181B?style=for-the-badge&logo=opencode&logoColor=white" alt="OpenCode" /></a>
+  <a href="https://antigravity.google"><img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Antigravity" /></a>
 </p>
 
 ## Selected projects
