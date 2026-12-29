@@ -32,9 +32,9 @@ I'm **Wahyu Febri**, a developer from **Purbalingga, Indonesia** 🇮🇩. I enj
 
 | Project | What it is |
 | --- | --- |
+| [**uProot**](https://github.com/wahyuzero/uproot) | Standalone, zero-ptrace, zero-libc userspace chroot & syscall virtualization runtime for Android/Termux and unprivileged Linux. |
 | [**Scorp**](https://github.com/wahyuzero/scorp) | A tiny Go agent that connects an LLM to your system. |
 | [**CloakBrowser Termux**](https://github.com/wahyuzero/cloak-browser-termux) | Run stealth-Chromium MCP natively on Android via Termux — no root, no proot. |
-| [**WinXP Web**](https://github.com/wahyuzero/winxp-web) | A browser-based Windows XP-inspired desktop experience. |
 
 ## GitHub overview
 
